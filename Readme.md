@@ -163,9 +163,7 @@ Open a Pull Request
 
 
 
-📄 License
 
-This project is licensed under the MIT License — feel free to use it for learning, portfolio, or production purposes.
 
 
 👤 Author
